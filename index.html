@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>登录注册演示</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="brand-panel" aria-label="项目介绍">
+        <div class="brand-mark">D</div>
+        <div>
+          <p class="eyebrow">Demo Project</p>
+          <h1>欢迎回来</h1>
+          <p class="brand-copy">
+            一个干净、现代的登录注册演示界面，适合继续扩展成真实产品入口。
+          </p>
+        </div>
+        <div class="stats" aria-label="演示数据">
+          <div>
+            <strong>24k</strong>
+            <span>活跃用户</span>
+          </div>
+          <div>
+            <strong>99.9%</strong>
+            <span>服务可用</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-panel" aria-label="账号表单">
+        <div class="tabs" role="tablist" aria-label="账号操作">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="login">
+            登录
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="register">
+            注册
+          </button>
+        </div>
+
+        <form class="auth-form is-active" id="loginForm" data-form="login" novalidate>
+          <div class="form-heading">
+            <h2>登录账号</h2>
+            <p>输入邮箱和密码继续访问。</p>
+          </div>
+
+          <label class="field">
+            <span>邮箱</span>
+            <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required />
+            <small class="error-message"></small>
+          </label>
+
+          <label class="field">
+            <span>密码</span>
+            <input type="password" name="password" placeholder="请输入密码" autocomplete="current-password" minlength="6" required />
+            <small class="error-message"></small>
+          </label>
+
+          <div class="form-row">
+            <label class="check">
+              <input type="checkbox" name="remember" />
+              <span>记住我</span>
+            </label>
+            <a href="#" class="text-link">忘记密码？</a>
+          </div>
+
+          <button class="submit-btn" type="submit">立即登录</button>
+          <p class="form-status" role="status"></p>
+        </form>
+
+        <form class="auth-form" id="registerForm" data-form="register" novalidate>
+          <div class="form-heading">
+            <h2>创建账号</h2>
+            <p>填写基础信息，马上开始体验。</p>
+          </div>
+
+          <label class="field">
+            <span>用户名</span>
+            <input type="text" name="username" placeholder="请输入用户名" autocomplete="username" minlength="2" required />
+            <small class="error-message"></small>
+          </label>
+
+          <label class="field">
+            <span>邮箱</span>
+            <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required />
+            <small class="error-message"></small>
+          </label>
+
+          <label class="field">
+            <span>密码</span>
+            <input type="password" name="password" placeholder="至少 6 位字符" autocomplete="new-password" minlength="6" required />
+            <small class="error-message"></small>
+          </label>
+
+          <label class="field">
+            <span>确认密码</span>
+            <input type="password" name="confirmPassword" placeholder="再次输入密码" autocomplete="new-password" minlength="6" required />
+            <small class="error-message"></small>
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="terms" required />
+            <span>我已阅读并同意服务条款</span>
+          </label>
+
+          <button class="submit-btn" type="submit">创建账号</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
